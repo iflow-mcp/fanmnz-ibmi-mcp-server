@@ -16,6 +16,10 @@ dist/
 .env.test.local
 .env.production.local
 
+# IBM i credentials and connection info
+**/config.json
+**/credentials.json
+
 # IDE files
 .vscode/settings.json
 .idea/
@@ -42,3 +46,6 @@ coverage/
 # Temporary folders
 tmp/
 temp/
+
+# Git
+.git/

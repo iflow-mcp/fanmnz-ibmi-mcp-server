@@ -1,0 +1,14 @@
+{
+  "type": "node",
+  "request": "launch",
+  "name": "Debug IBM i MCP Server",
+  "program": "${workspaceFolder}/build/index.js",
+  "console": "integratedTerminal",
+  "envFile": "${workspaceFolder}/.env",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "preLaunchTask": "build",
+  "outFiles": ["${workspaceFolder}/build/**/*.js"],
+  "sourceMaps": true
+}

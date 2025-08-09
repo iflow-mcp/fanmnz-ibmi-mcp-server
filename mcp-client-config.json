@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ibmi-mcp-server": {
+      "command": "node",
+      "args": ["C:\\Users\\A289263\\IBM\\MCP server IBM i\\MCP server\\build\\index.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
